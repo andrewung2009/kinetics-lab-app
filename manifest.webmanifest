@@ -1,13 +1,19 @@
 {
-  "name": "Unit 4 Lab — Keyword Quiz",
-  "short_name": "Unit 4 Lab",
-  "description": "Learn A-Level Chemistry Unit 4 one keyword at a time: kinetics, equilibria, acid–base, entropy and energetics.",
+  "id": "./",
+  "name": "Unit 4, explained",
+  "short_name": "Unit 4",
+  "description": "A complete teaching course for Edexcel IAL Chemistry Unit 4.",
+  "lang": "en-GB",
+  "dir": "ltr",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone"],
   "orientation": "portrait",
-  "background_color": "#eef7f3",
-  "theme_color": "#eef7f3",
+  "background_color": "#f7f3ea",
+  "theme_color": "#f7f3ea",
+  "categories": ["education", "productivity"],
+  "prefer_related_applications": false,
   "icons": [
     {
       "src": "./icon-192.png",
@@ -24,10 +30,17 @@
   ],
   "shortcuts": [
     {
-      "name": "Today's 5",
-      "short_name": "Today",
-      "description": "Start today's five cards",
-      "url": "./?daily=1",
+      "name": "Continue the course",
+      "short_name": "Course",
+      "description": "Open the course home",
+      "url": "./#/",
+      "icons": [{ "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Examiner Room",
+      "short_name": "Examiner",
+      "description": "Open the mark-scheme language room",
+      "url": "./#/exam",
       "icons": [{ "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" }]
     }
   ]
